@@ -3,11 +3,17 @@
 ## Project Outline
 GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting System (PTS) extracts passenger and crew information from Advance Passenger Information and Passenger Name Records so that it may be vetted against internal border control holdings. [Full Details](https://github.com/StaffsMSC-ASD/ProjectPTS/wiki/GreenLine-Systems---Scenario)
 
-### Team Tasks:
-•	Understand the story  
-•	Convert stories ‘to do’ tasks (Lecture 4)  
-•	Prioritisation and refinement  
-•	Sprint planning and sprint backlog    
+**Group roles:**  
+**Database**– Rob  
+**Backend** – Omer, Leo (Omer I placed you here as you have mentioned you are ok with PHP)  
+**Frontend** – Takis, Marina  
+**Testing** – Mixed  
+
+**Technology:**  
+**Front-end** – HTML5/PHP  
+**Back-end** – PHP  
+**Database** – Oracle (is this right Rob? I've seen you mention mySQL on the hosting)  
+   
 ## Project Calendar dates (this will move to a separate wiki soon)
 I have worked these out from Ben's email  
 Sprint 1 start 02/11/2017 - Sprint 1 end 08/11/2017   
