@@ -23,4 +23,8 @@ The GreenLine Passenger Targeting System (PTS) extracts passenger and crew infor
 ----o	Shared folders can be populated with either passengers or flights via manual point-and-click or drag-and-drop functionality or automation (based on user-defined and organization-defined settings).  
 ----o	 Administrative controls can be created to restrict information only to those users with a “Need to Know”.  
 
-
+### Team Tasks:
+•	Understand the story  
+•	Convert stories ‘to do’ tasks (Lecture 4)  
+•	Prioritisation and refinement  
+•	Sprint planning and sprint backlog 
