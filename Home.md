@@ -8,7 +8,7 @@ GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting Sys
 •	Convert stories ‘to do’ tasks (Lecture 4)  
 •	Prioritisation and refinement  
 •	Sprint planning and sprint backlog    
-## Project Calendar dates
+## Project Calendar dates (this will move to a separate wiki soon)
 I have worked these out from Ben's email  
 Sprint 1 start 02/11/2017 - Sprint 1 end 08/11/2017   
 Sprint 2 start 09/11/2017 - Sprint 2 end 15/11/2017  
@@ -19,3 +19,4 @@ Sprint 4 start 23/11/2017 - Sprint 4 end 29/11/2017
 Please everyone review these and add detail.  
 09/11/2017 - Ben, Rob, Omer, Leo, Takis - Daily standup  
 16/11/2017 - Ben, Leo, Omer Sprint Review Meeting - Action Publish Meeting minutes for the rest of the team.  
+17/11/2017 - Marina, Takis, Leo on Slack.
