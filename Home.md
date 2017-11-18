@@ -12,7 +12,7 @@ GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting Sys
 I have worked these out from Ben's email
 Sprint 1 start 02/11/2017 - Sprint 1 end 08/11/2017   
 Sprint 2 start 09/11/2017 - Sprint 2 end 15/11/2017  
-Sprint 3 start 16/11/2017 - Sprint 3 end 22/11/2017 <-- we are here
+Sprint 3 start 16/11/2017 - Sprint 3 end 22/11/2017 <-- we are here  
 Sprint 4 start 23/11/2017 - Sprint 4 end 29/11/2017  
 
 ##Meetings
