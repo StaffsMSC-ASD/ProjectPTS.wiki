@@ -27,7 +27,4 @@ Sprint 3 start 16/11/2017 - Sprint 3 end 22/11/2017 <-- we are here
 Sprint 4 start 23/11/2017 - Sprint 4 end 29/11/2017  
 
 ## Meetings
-Please everyone review these and add detail.  
-09/11/2017 - Ben, Rob, Omer, Leo, Takis - Daily standup  
-16/11/2017 - Ben, Leo, Omer Sprint Review Meeting - Action Publish Meeting minutes for the rest of the team.  
-17/11/2017 - Marina, Takis, Leo on Slack.
+Please everyone review the meeting showing on the menu on the right and add detail from any notes they may have? Or add any meetings that I didn't attend with information.
