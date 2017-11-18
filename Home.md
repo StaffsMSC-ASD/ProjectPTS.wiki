@@ -2,10 +2,10 @@
 
 ## Project Outline
 ### Team Tasks:
-•	Understand the story
-•	Convert stories ‘to do’ tasks (Lecture 4)
-•	Prioritisation and refinement
-•	Sprint planning and sprint backlog  
+•	Understand the story  
+•	Convert stories ‘to do’ tasks (Lecture 4)  
+•	Prioritisation and refinement  
+•	Sprint planning and sprint backlog    
 ## Project Calendar dates
 
 09/11/2017 - Ben, Rob, Omer, Leo, Takis - Daily standup
