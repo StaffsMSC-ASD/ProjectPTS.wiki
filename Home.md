@@ -14,7 +14,7 @@ GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting Sys
 **Back-end** – PHP  
 **Database** – Oracle (is this right Rob? I've seen you mention mySQL on the hosting)  
 
-SCRUM Planning tools  
+**SCRUM Planning tools**  
 **SLACK** - Team collaboration/chat  
 **GITHUB** - Code repository - Documentation Repository - WIKI  
 **SKYPE** - Originally skype for business but people seem to be having issues connecting on group chat ideas? Normal skype?
