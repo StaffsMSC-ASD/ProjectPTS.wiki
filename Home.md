@@ -5,14 +5,14 @@ GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting Sys
 
 **Group roles:**  
 **Database**– Rob  
-**Backend** – Omer, Leo (Omer I placed you here as you have mentioned you are ok with PHP)  
+**Backend** – Omer, Leo  
 **Frontend** – Takis, Marina  
-**Testing** – Mixed  
+**Testing** – Badi
 
 **Technology:**  
 **Front-end** – HTML5/PHP  
 **Back-end** – PHP  
-**Database** – Oracle (is this right Rob? I've seen you mention mySQL on the hosting)  
+**Database** – mySQL 
 
 **SCRUM Planning tools**  
 **SLACK** - Team collaboration/chat  
