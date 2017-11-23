@@ -19,3 +19,15 @@ Database – Rob
 Backend – Omer, Leo  
 Front end – Takis, Marina  
 Testing/Design – Badi  
+-  Sprint Backlog created https://github.com/StaffsMSC-ASD/ProjectPTS/projects/1  
+-   Writing the code for back end To fetch passenger/flight details from the Database #10  
+Issue in SQL script, primary key for airports table not created #14
+SQL Script needed to initiate tables in database #4
+Build 'Passenger' table for system #5
+Build 'Risk' table for system #7
+Database ERD's (Entity relationship diagrams) #3
+
+
+
+
+
