@@ -1,6 +1,6 @@
 # Sprint Review Meeting 22/11/2017
 
-**Attended: Leo, Marina, Rob, Badi, Takis**
+**Attended: Leo, Marina, Rob, Badi, Takis, Omer**
 
 ## Meeting invitation
 Today is the last day of sprint 1, I know it's been a bit slow to get going but I think we managed to get everyone on board and make some good progress in the last week. I also think that we've set a good foundation for the next sprint. So our meeting at 7 will be a sprint review, please all try to attend, we'll just have it on Slack to save time trying to get voice conferencing working.  
