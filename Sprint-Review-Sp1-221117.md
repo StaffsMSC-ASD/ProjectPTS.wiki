@@ -10,3 +10,7 @@ https://www.mountaingoatsoftware.com/agile/scrum/meetings/sprint-review-meeting
 
 So the focus of this meeting will be to review what we set out to do this sprint and what we achieved, this will give us a baseline to discuss the Sprint 2 activities tomorrow. I will take notes from the meeting and create the Sprint Review document to add to our project artifacts, I'd like everyone to peer review this and add as necessary on gitHub.  
 ## Minutes
+In the meeting involved going round the team and discussing work completed during this sprint, each team member gave an update on their progress completed and outstanding items left to be carried over to the next sprint backlog. This was done against tasks allocated in the sprint backlog. Overall it was felt that although the team had a slow start the activities and team collaboration were starting to work well. The team is very friendly and communicate well, the Agile processes have started to kick in now and the team felt more comfortable with the tasks allocated. This is a first attempt for most at agile working and it's very positive to see everyone come together to produce completed tasks.
+### Completed tasks from Sprint 1
+- Tools for collaboration identified and configured, these include; Slack, gitHub, Skype, Test server with Php/mySql (kindly provided by Rob from his personal web hosting account).  
+- Roles identified and allocated
