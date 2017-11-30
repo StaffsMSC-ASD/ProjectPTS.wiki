@@ -8,6 +8,10 @@ From this list of stories we will create finer grained stories for allocating ta
 So that I can: see information about passenger and about flight.
 Success Criteria:
 
+#2 M. As a user I need to: Click on the Admin Login in navigation and get the admin login page.
+So that I can: Login to my account.
+Success Criteria:
+
 #1 --5 As a user I need to: view a map layer and plot users on it
 So that I can: view information against the map
 Success Criteria: 
