@@ -4,6 +4,10 @@ From this list of stories we will create finer grained stories for allocating ta
 # Story number
 -- Story priority 1 highest 5 lowest
 
+#1 M. As a user I need to: have two buttons on the home page, one for passenger and one for flight.
+So that I can: see information about passenger and about flight.
+Success Criteria:
+
 #1 --5 As a user I need to: view a map layer and plot users on it
 So that I can: view information against the map
 Success Criteria: 
