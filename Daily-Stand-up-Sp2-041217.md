@@ -1,4 +1,4 @@
-# Daily Stand up Sp2 041217 (draft)
+# Daily Stand up Sp2 041217
 
 **Attended: Rob, Ben, Omer, Leo, Marina, Takis**  
 
