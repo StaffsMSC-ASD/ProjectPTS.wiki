@@ -18,7 +18,7 @@ GreenLine Passenger Targeting System (PTS) The GreenLine Passenger Targeting Sys
 **SLACK** - Team collaboration/chat  
 **GITHUB** - Code repository - Documentation Repository - WIKI  
 **SKYPE** - Originally skype for business but people seem to be having issues connecting on group chat ideas? Normal skype?
-   
+** Test server url: [http://dev.rhartley.tech:5678](http://dev.rhartley.tech:5678) **  
 ## Project Calendar dates (this will move to a separate wiki soon)
 I have worked these out from Ben's email  
 Sprint 1 start 02/11/2017 - Sprint 1 end 08/11/2017   
