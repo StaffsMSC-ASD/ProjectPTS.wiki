@@ -9,10 +9,12 @@
 2. Login authenticates user on failure shows error.php
 
 ## Database
+1. Update ERD document
 
-## UML
+## UML/Design
 1. Update Admin User case diagram to include list all flights and list all passengers
 2. Update activity diagram to include list all flights and list all passengers
+3. Move Database ERD document to design and export as PDF
 
 ## Testing
 1. Update test plan with list all flights and list all passengers
