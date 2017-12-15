@@ -3,10 +3,11 @@
 2. Add link for list all flights, from SearchFlight.php to listofallFlights.php
 3. Change text on list all flights listallFlights.php
 4. Change text on flight results
+5. Create error.php to display login form again with appropriate text and messaging.
 
 ## Back end
 1. Login authenticates user on success shows HomePage.php
-2. Login authenticates user on failure shows error.php
+2. Login authenticates user on failure shows error.php [dependency on fe.5]
 
 ## Database
 1. Update ERD document
