@@ -4,10 +4,14 @@
 3. Change text on list all flights listallFlights.php
 4. Change text on flight results
 5. Create error.php to display login form again with appropriate text and messaging.
+6. Amend Passenger Search to display User information about searches
+7. Amend Flights Search to display User information about searches.
 
 ## Back end
 1. Login authenticates user on success shows HomePage.php
 2. Login authenticates user on failure shows error.php [dependency on fe.5]
+3. Amend Passenger Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed.
+4. Amend Flight Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed. 
 
 ## Database
 1. Update ERD document
