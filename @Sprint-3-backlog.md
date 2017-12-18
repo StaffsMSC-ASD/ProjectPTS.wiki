@@ -12,10 +12,13 @@
 2. Login authenticates user on failure shows error.php [dependency on fe.5]
 3. Amend Passenger Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed.
 4. Amend Flight Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed.
-5. Amend Flight details to display list of passengers on the flight +  crew number, capacity, origin, destination 
+5. Amend Flight details to display list of passengers on the flight +  crew number, capacity, origin, destination
+6. Amend Passenger details to output the ticket number
+7. Amend the Passenger flight to search by ticket number
 
 ## Database
 1. Update ERD document
+2. Update Passenger details to include the ticket number
 
 ## UML/Design
 1. Update Admin User case diagram to include list all flights and list all passengers
