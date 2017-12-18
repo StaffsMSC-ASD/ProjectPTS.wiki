@@ -11,7 +11,8 @@
 1. Login authenticates user on success shows HomePage.php
 2. Login authenticates user on failure shows error.php [dependency on fe.5]
 3. Amend Passenger Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed.
-4. Amend Flight Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed. 
+4. Amend Flight Search to allow 1 or more textboxes to be used for search, currently only first name or all are allowed.
+5. Amend Flight details to display list of passengers on the flight +  crew number, capacity, origin, destination 
 
 ## Database
 1. Update ERD document
