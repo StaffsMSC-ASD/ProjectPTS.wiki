@@ -6,6 +6,7 @@
 5. Create error.php to display login form again with appropriate text and messaging.
 6. Amend Passenger Search to display User information about searches
 7. Amend Flights Search to display User information about searches.
+8. Updated homepage to remove links and add buttons for searches.
 
 ## Back end
 1. Login authenticates user on success shows HomePage.php
